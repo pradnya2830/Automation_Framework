@@ -2,12 +2,12 @@
 <testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-06-17T16:07:16 IST" name="Suite" finished-at="2026-06-17T16:07:23 IST" duration-ms="6603">
+  <suite started-at="2026-06-25T13:07:15 IST" name="Suite" finished-at="2026-06-25T13:07:24 IST" duration-ms="9363">
     <groups>
     </groups>
-    <test started-at="2026-06-17T16:07:16 IST" name="TestChrome" finished-at="2026-06-17T16:07:18 IST" duration-ms="2260">
+    <test started-at="2026-06-25T13:07:15 IST" name="TestChrome" finished-at="2026-06-25T13:07:19 IST" duration-ms="4137">
       <class name="com.loginTest.VerifyTest001">
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.loginTest.VerifyTest001@5b12b668]" started-at="2026-06-17T16:07:16 IST" name="setUp" finished-at="2026-06-17T16:07:18 IST" duration-ms="1677" status="PASS">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.loginTest.VerifyTest001@5b12b668]" started-at="2026-06-25T13:07:15 IST" name="setUp" finished-at="2026-06-25T13:07:18 IST" duration-ms="3002" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -18,19 +18,19 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="verifyLoginTest()[pri:0, instance:com.loginTest.VerifyTest001@5b12b668]" started-at="2026-06-17T16:07:18 IST" name="verifyLoginTest" finished-at="2026-06-17T16:07:18 IST" duration-ms="357" status="PASS">
+        <test-method signature="verifyLoginTest()[pri:0, instance:com.loginTest.VerifyTest001@5b12b668]" started-at="2026-06-25T13:07:18 IST" name="verifyLoginTest" finished-at="2026-06-25T13:07:19 IST" duration-ms="554" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyLoginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.loginTest.VerifyTest001@5b12b668]" started-at="2026-06-17T16:07:18 IST" name="tearDown" finished-at="2026-06-17T16:07:18 IST" duration-ms="184" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.loginTest.VerifyTest001@5b12b668]" started-at="2026-06-25T13:07:19 IST" name="tearDown" finished-at="2026-06-25T13:07:19 IST" duration-ms="515" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- com.loginTest.VerifyTest001 -->
     </test> <!-- TestChrome -->
-    <test started-at="2026-06-17T16:07:18 IST" name="TestEdge" finished-at="2026-06-17T16:07:23 IST" duration-ms="4326">
+    <test started-at="2026-06-25T13:07:19 IST" name="TestEdge" finished-at="2026-06-25T13:07:24 IST" duration-ms="5199">
       <class name="com.loginTest.VerifyTest001">
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.loginTest.VerifyTest001@c0c2f8d]" started-at="2026-06-17T16:07:18 IST" name="setUp" finished-at="2026-06-17T16:07:22 IST" duration-ms="3780" status="PASS">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.loginTest.VerifyTest001@c0c2f8d]" started-at="2026-06-25T13:07:19 IST" name="setUp" finished-at="2026-06-25T13:07:23 IST" duration-ms="3933" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -41,11 +41,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="verifyLoginTest()[pri:0, instance:com.loginTest.VerifyTest001@c0c2f8d]" started-at="2026-06-17T16:07:22 IST" name="verifyLoginTest" finished-at="2026-06-17T16:07:23 IST" duration-ms="343" status="PASS">
+        <test-method signature="verifyLoginTest()[pri:0, instance:com.loginTest.VerifyTest001@c0c2f8d]" started-at="2026-06-25T13:07:23 IST" name="verifyLoginTest" finished-at="2026-06-25T13:07:24 IST" duration-ms="465" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyLoginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.loginTest.VerifyTest001@c0c2f8d]" started-at="2026-06-17T16:07:23 IST" name="tearDown" finished-at="2026-06-17T16:07:23 IST" duration-ms="198" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.loginTest.VerifyTest001@c0c2f8d]" started-at="2026-06-25T13:07:24 IST" name="tearDown" finished-at="2026-06-25T13:07:24 IST" duration-ms="795" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
